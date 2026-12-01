@@ -1,0 +1,10 @@
+{
+  "name": "illustration-to-vector",
+  "version": "1.0.0",
+  "description": "Turn raster illustrations trapped in a deck, PDF or screenshot into clean, layered, high-resolution SVGs: extract, reconstruct cut tiles, split into paper / ink / accent plates, trace in Illustrator, QA on light, accent and dark backgrounds.",
+  "author": { "name": "nicolleadduci", "url": "https://github.com/nicolleadduci" },
+  "homepage": "https://github.com/nicolleadduci/illustration-to-vector",
+  "repository": "https://github.com/nicolleadduci/illustration-to-vector",
+  "license": "MIT",
+  "keywords": ["svg", "vectorize", "illustrator", "image-trace", "illustration", "pptx", "engraving", "design"]
+}

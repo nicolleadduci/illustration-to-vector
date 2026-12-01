@@ -1,0 +1,8 @@
+{
+  "name": "illustration-to-vector",
+  "description": "Illustration to Vector: a Claude Code skill that turns raster illustrations into clean, layered SVGs.",
+  "owner": { "name": "nicolleadduci", "url": "https://github.com/nicolleadduci" },
+  "plugins": [
+    { "name": "illustration-to-vector", "source": "./", "description": "Raster illustrations from a deck, PDF or screenshot → clean, layered, high-res SVGs (paper / ink / accent).", "version": "1.0.0" }
+  ]
+}
